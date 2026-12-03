@@ -21,6 +21,15 @@ Revise and Resubmit, *The Review of Economic Studies*.
 <a href="https://www.nber.org/papers/w32369"
 target="_blank" rel="noopener noreferrer">NBER Working Paper #32369</a>.
 
+<a href="https://drive.google.com/file/d/1keam15gSpS7dde6mD5GebtpNfK_o2jji/view"
+   target="_blank" rel="noopener noreferrer">Predictive Risk Scores in the Public Sector: Experimental Evidence from Child-Protection Investigations </a> (with <a href="https://sites.google.com/view/jasonbaron/home"
+target="_blank" rel="noopener noreferrer">Jason Baron</a> and
+<a href="https://sites.google.com/view/arkadevghosh/home"
+target="_blank" rel="noopener noreferrer">Arkadev Ghosh</a>).
+Revise and Resubmit, *Journal of the European Economic Association*.
+<a href="https://www.nber.org/papers/w35540"
+target="_blank" rel="noopener noreferrer">NBER Working Paper #35540</a>.
+
 <a href="https://drive.google.com/file/d/1uq37SvPws2auQOys3n1WGH2k_XMfMCsM/view?usp=sharing"
    target="_blank" rel="noopener noreferrer">Rebuilding Livelihoods after a Natural Disaster: Turning to Entrepreneurship</a>
 (with <a href="https://www.cpc.unc.edu/people/fellows/elizabeth-frankenberg/"
@@ -38,14 +47,6 @@ target="_blank" rel="noopener noreferrer">Quitzé Valenzuela-Stookey</a> and
 target="_blank" rel="noopener noreferrer">Jason Baron</a>).
 <a href="https://www.nber.org/papers/w35383"
 target="_blank" rel="noopener noreferrer">NBER Working Paper #35383</a>.
-
-<a href="https://drive.google.com/file/d/1keam15gSpS7dde6mD5GebtpNfK_o2jji/view"
-   target="_blank" rel="noopener noreferrer">Predictive Risk Scores in the Public Sector: Experimental Evidence from Child-Protection Investigations </a> (with <a href="https://sites.google.com/view/jasonbaron/home"
-target="_blank" rel="noopener noreferrer">Jason Baron</a> and
-<a href="https://sites.google.com/view/arkadevghosh/home"
-target="_blank" rel="noopener noreferrer">Arkadev Ghosh</a>).
-<a href="https://www.nber.org/papers/w35540"
-target="_blank" rel="noopener noreferrer">NBER Working Paper #35540</a>.
 
 <a href="https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/27/2024/07/Automatic-policies-2024.07.21.pdf"
    target="_blank" rel="noopener noreferrer">Smaller than We Thought? The Effect of Automatic Savings Policies</a>
