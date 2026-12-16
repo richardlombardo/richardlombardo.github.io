@@ -30,6 +30,17 @@ Revise and Resubmit, *Journal of the European Economic Association*.
 <a href="https://www.nber.org/papers/w35540"
 target="_blank" rel="noopener noreferrer">NBER Working Paper #35540</a>.
 
+<a href="https://drive.google.com/file/d/1HHzKUKiC8JBlvz_LZe-OZq0NiXA9B7bv/view"
+   target="_blank" rel="noopener noreferrer">Human Decisions and Machine Predictions in Multistage Systems </a> (with <a href="https://sites.google.com/view/jasonbaron/home"
+target="_blank" rel="noopener noreferrer">Jason Baron</a>,
+<a href="https://sites.google.com/site/willdobbie/"
+target="_blank" rel="noopener noreferrer">Will Dobbie</a>,
+<a href="https://economics.mit.edu/people/faculty/ashesh-rambachan"
+target="_blank" rel="noopener noreferrer">Ashesh Rambachan</a>, and
+<a href="https://ssw.umich.edu/directories/contacts/tenure-track-faculty/joseph-p-ryan/joryan"
+target="_blank" rel="noopener noreferrer">Joseph Ryan</a>).
+
+
 <a href="https://drive.google.com/file/d/1uq37SvPws2auQOys3n1WGH2k_XMfMCsM/view?usp=sharing"
    target="_blank" rel="noopener noreferrer">Rebuilding Livelihoods after a Natural Disaster: Turning to Entrepreneurship</a>
 (with <a href="https://www.cpc.unc.edu/people/fellows/elizabeth-frankenberg/"
@@ -62,16 +73,6 @@ target="_blank" rel="noopener noreferrer">NBER Working Paper #32828</a>.
 
 
 ## Works in Progress
-
-Human Decisions and Machine Predictions in Multistage Systems
-(with <a href="https://sites.google.com/view/jasonbaron/home"
-target="_blank" rel="noopener noreferrer">Jason Baron</a>,
-<a href="https://sites.google.com/site/willdobbie/"
-target="_blank" rel="noopener noreferrer">Will Dobbie</a>,
-<a href="https://economics.mit.edu/people/faculty/ashesh-rambachan"
-target="_blank" rel="noopener noreferrer">Ashesh Rambachan</a>, and
-<a href="https://ssw.umich.edu/directories/contacts/tenure-track-faculty/joseph-p-ryan/joryan"
-target="_blank" rel="noopener noreferrer">Joseph Ryan</a>).
 
 The Impact of Maltreatment Investigations on Child Wellbeing
 (with <a href="https://sites.google.com/view/jasonbaron/home"
