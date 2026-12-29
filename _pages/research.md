@@ -39,6 +39,8 @@ target="_blank" rel="noopener noreferrer">Will Dobbie</a>,
 target="_blank" rel="noopener noreferrer">Ashesh Rambachan</a>, and
 <a href="https://ssw.umich.edu/directories/contacts/tenure-track-faculty/joseph-p-ryan/joryan"
 target="_blank" rel="noopener noreferrer">Joseph Ryan</a>).
+<a href="https://www.nber.org/papers/w36173"
+target="_blank" rel="noopener noreferrer">NBER Working Paper #36173</a>.
 
 
 <a href="https://drive.google.com/file/d/1uq37SvPws2auQOys3n1WGH2k_XMfMCsM/view?usp=sharing"
